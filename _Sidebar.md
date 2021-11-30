@@ -1,2 +1,6 @@
-* [Planos de Suporte da AWS - local](RicardoSantosSantana/aws/planos_suporte.md) 
- * [FAQ - local](RicardoSantosSantana/aws/FAQ.md) 
+
+:link: __links úteis__
+
+* [Preparação para o exame de certificação da AWS](https://aws.amazon.com/pt/certification/certification-prep/).
+
+* [Perguntas Frequentes sobre certificação da AWS](https://aws.amazon.com/pt/certification/faqs/).
