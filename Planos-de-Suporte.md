@@ -1,4 +1,5 @@
 # :rocket: TOP 10 Perguntas Frequentes Planos de Suporte
+> [Resumo do plano de suporte AWS em PDF](https://github.com/RicardoSantosSantana/links-estudos/blob/2.0.0/aws/Resumo%2BPlanos%2Bde%2BSuporte%2BAWS.pdf)
 
 __1: Quais são os planos de suporte disponíveis na AWS?__
 
