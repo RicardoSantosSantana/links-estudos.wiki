@@ -34,3 +34,8 @@ aplicativos de usuários finais (como e-mail baseado na web). Com uma oferta de
 SaaS, você não precisa pensar sobre a manutenção do serviço ou o gerenciamento
 da infraestrutura subjacente. Você só precisa se preocupar sobre como utilizará esse
 software específico.
+
+## 🤔 Ajuda para Mentalizar
+![Tipos de Computação em Nuvem](https://github.com/RicardoSantosSantana/links-estudos/blob/master/assets/images/tipos_computacao_nuvem_2.png)
+
+![Tipos de Computação em Nuvem](https://github.com/RicardoSantosSantana/links-estudos/blob/master/assets/images/tipos_computacao_nuvem_3.png)
