@@ -1,4 +1,7 @@
 # :cloud: Seis vantagens da Computação na Nuvem
+
+(Vantagens da computação em nuvem)[https://github.com/RicardoSantosSantana/links-estudos/blob/master/aws/aws-overview.pdf]
+
 ![Tempo Resposta SLA](https://github.com/RicardoSantosSantana/links-estudos/blob/master/assets/images/vantagens_1.jpg)
 
 Na aula anterior, estudamos sobre Seis Vantagens da Computação na Nuvem e mencionei palavras-chave para facilitar a sua memorização.
