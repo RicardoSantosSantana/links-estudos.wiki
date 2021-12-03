@@ -68,3 +68,29 @@ __10: Como faço para fechar minha conta da AWS?__
 * Antes de fechar a conta, lembre-se de fazer backup de todos os aplicativos e dados que você precisa guardar. A AWS poderá não conseguir recuperar os dados da sua conta depois que ela for fechada. Após concluir seu backup, visite a página [Configurações da conta](https://console.aws.amazon.com/billing/home?#/account) e selecione “Encerrar conta”. Isso fechará sua conta da AWS e cancelará todos os seus serviços da AWS. Você não poderá acessar os serviços da AWS, nem executar novos recursos quando sua conta estiver fechada.
 
 [Quer se aprofundar?](https://aws.amazon.com/pt/faqs/)
+
+***
+# Teste 1
+
+__A sua empresa deseja assinar um plano de suporte em que o acordo de nível de serviço (SLA) - caso o sistema de produção fique inativo - seja respondido em até 01 hora.__
+
+Qual é o plano de suporte mais barato e que atende essa solicitação?
+
+__Enterprise - Business - Basic - Developer ?__
+
+>Os planos Business e Enterprise possuem o acordo de nível de serviço (SLA), de até 01 hora, para responder contra incidentes de sistema de produção inativo. Porém o enunciado informa que sua empresa deseja o plano mais em barato e que atenda essa solicitação. __Por isso a resposta correta é o plano Business.__
+
+
+__Um grupo de desenvolvedores de uma startup está procurando o melhor plano de suporte da AWS. Eles atuam em horário comercial e um dos desenvolvedores ficou responsável na abertura dos tickets.__
+
+Qual é o melhor plano de suporte para eles?
+
+__Enterprise - Business - Basic - Developer ?__
+
+> O plano __Developer__ atende todos os requisitos.
+
+__Você atua em uma multinacional que está na fase de escolher um plano de suporte na AWS. Como o seu sistema é de missão crítica, ele não pode ficar sem serviço (fora do ar) por mais de 15 minutos. Também é um desejo do board (conselho que toma as decisões estratégicas) da empresa, que um arquiteto da AWS venha a revisar o seu ambiente na Nuvem.__
+
+Qual o melhor plano de suporte que você sugere?
+
+>O plano __Enterprise__ atende todos os requisitos. Dica: No anunciado foi informado missão crítica, SLA de até 15 minutos e arquiteto AWS.
