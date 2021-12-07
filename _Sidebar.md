@@ -1,4 +1,3 @@
-
 :link: __links úteis__
 
 * [Preparação para o exame de certificação da AWS](https://aws.amazon.com/pt/certification/certification-prep/).
@@ -15,8 +14,8 @@
 
 * [Infraestrutura global](https://aws.amazon.com/pt/about-aws/global-infrastructure/)
 
-
 * [Regiões e zonas de disponibilidade](https://aws.amazon.com/pt/about-aws/global-infrastructure/regions_az/)
 
-
 * [Responsabilidade compartilhada](https://aws.amazon.com/pt/compliance/shared-responsibility-model/)
+
+* [Simulado em Inglês - Gratuíto](https://www.testpreptraining.com/aws-certified-cloud-practitioner-free-practice-test)
